@@ -1,0 +1,7 @@
+package com.hei.school.rentproject.exception;
+
+public class InvalidOperationException extends RuntimeException {
+    public InvalidOperationException(String message) {
+        super(message);
+    }
+}
